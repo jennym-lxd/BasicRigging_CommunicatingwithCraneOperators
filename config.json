@@ -1,0 +1,1175 @@
+{
+	"config": {
+		"colors": {
+			"background": "#333",
+			"text": "#000000",
+			"experimental": false,
+			"theme": ""
+		},
+		"indicator": true,
+		"pagination": true,
+		"pageNumbers": true,
+		"enableCustomCSS": true,
+		"hasAnswerFeedback": true,
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"minimumScore": 0,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"background": "fit_content_assets/usda9qujspnolkymdzg5.png",
+		"customCSS": "/*/ Insert your company colors below,\n\nThe first four assets are the buttons in the course,\n\nFor the \".__active\" assets, reverse your colors (this is for when buttons are pressed)/*/\n\n.btn.btn-muted {background-color: white; color: black; border: 1px solid black;}\n.btn.btn-muted.__active {background-color: black; color: white; border: 1px solid black;}\n\n.btn.btn-solid {background-color: white; color: black; border: 1px solid black;}\n.btn.btn-solid.__active {background-color: black; color: white; border: 1px solid black;}\n\n/*/ This is the box in the corner of the screen that tells you the slide numbers /*/\n\n#lesson-header-nav {background-color: white; color: black; border: 1px solid black;}\n\n/*/ This is the progress bar at the top of the lesson /*/\n\n#indicator {background-color: white; color: black;}\n\n/*/ Below is the font for the lesson, you can change this by finding a font to import on Google Fonts /*/\n\n@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');\n\nbody{\n  font-family: Lato, Helvetica, sans-serif;\n}",
+		"direction": "ltr",
+		"logo": "",
+		"language": "",
+		"soundDisabled": false,
+		"incompleteOnFail": false
+	},
+	"isAudio": false,
+	"isOnline": false,
+	"index": 0,
+	"duration": 480,
+	"slides": [
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ImageSliderSlideDataDocument",
+			"id": "c6fc7f85-44c5-4e50-b154-418890739de8",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "c6fc7f85-44c5-4e50-b154-418890739de8",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Image Slider",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": null,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"prompt": "Swipe up to see more",
+				"items": [
+					{
+						"content": "fit_content_assets/stlqiy5skotjgba0ilet.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "transparent",
+						"caption": "# Communicating with Crane Operators",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ComparisonSlideDataDocument",
+			"id": "2c0b78d8-68dd-400e-bb1f-9a0a4a59d5f7",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "2c0b78d8-68dd-400e-bb1f-9a0a4a59d5f7",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "comparison",
+			"subtype": "reveal-further-information",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Guidelines for Crane Hand Signals",
+				"titleType": null,
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/oh5gwzdgtwxlfzbkmozf.png",
+					"label": null
+				},
+				"after": {
+					"contentType": "text",
+					"content": "## All signal persons must be qualified, understand the functions of the crane and the correct signals for those functions.",
+					"label": null
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Drag to reveal the content",
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ScratchToRevealSlideDataDocument",
+			"id": "8fb92adf-d728-4887-8a85-a727dcdc704d",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "8fb92adf-d728-4887-8a85-a727dcdc704d",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Scratch to Reveal",
+			"templateDescription": null,
+			"permanent": null,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Safety Precautions",
+				"titleType": null,
+				"before": {
+					"label": "Before starting the task you should check in with the crane operator to make sure that you are both on the same page.",
+					"content": "fit_content_assets/s3agux9afc8afo54h7yo.png",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "",
+					"content": "- Make sure the crane has been inspected\n- Make sure you both know the weight capacity of the crane, a chart can be found attached to the back of the crane.",
+					"contentType": "text"
+				},
+				"canvasBackground": "#bfe7fa",
+				"prompt": "Scratch to reveal the content",
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.CategoriesSlideDataDocument",
+			"id": "b939df0d-dfdf-46d9-8ad0-6e140f592b91",
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": null,
+							"content": "Is the following statement true or false?",
+							"id": "4f0e7ef4-3932-4970-8777-0bf7e3d7a8d2",
+							"type": null,
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"id": "814da938-d96e-457e-80e6-748e70c29ef6",
+								"type": "text",
+								"text": null
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"id": "fa8721a3-b9a0-4129-936f-e9ecdafa9a27",
+								"type": "text",
+								"text": null
+							}
+						],
+						"slideId": "b939df0d-dfdf-46d9-8ad0-6e140f592b91"
+					}
+				],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "b939df0d-dfdf-46d9-8ad0-6e140f592b91",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Categorise",
+			"templateDescription": null,
+			"permanent": null,
+			"data": {
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Is the following statement true or false?",
+				"titleType": null,
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "This statement is correct. It's important to know the correct hand signals to send to your crane driver."
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": null,
+						"out-of-time-prompt": null
+					}
+				},
+				"prompt": "Drag to the correct category",
+				"buttonText": "It's important to know the correct hand signals to send to your crane driver.",
+				"categories": [
+					{
+						"text": "True",
+						"correct": true
+					},
+					{
+						"text": "False",
+						"correct": false
+					}
+				],
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.CarouselSlideDataDocument",
+			"id": "a89d8047-c68b-43ec-96a8-b5132a96b654",
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": null,
+							"content": "Who's in charge of checking the weight capacity of the crane?",
+							"id": "4f909063-0585-4289-a8cf-83cfaedfa6b2",
+							"type": "text",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "The crane operator",
+								"correct": false,
+								"id": "6e038ca8-a2df-4e8b-9a24-401ab09fe7cf",
+								"type": "text",
+								"text": null
+							},
+							{
+								"content": "The rigger\n",
+								"correct": false,
+								"id": "58d33131-5a46-4cef-bfda-9115a7f29a3b",
+								"type": "text",
+								"text": null
+							},
+							{
+								"content": "Both the crane operator and the rigger",
+								"correct": true,
+								"id": "e6403e9f-3b8d-436b-8818-39b3a8fc942c",
+								"type": "text",
+								"text": null
+							}
+						],
+						"slideId": "a89d8047-c68b-43ec-96a8-b5132a96b654"
+					}
+				],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "a89d8047-c68b-43ec-96a8-b5132a96b654",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "carousel",
+			"subtype": "true-or-false",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Carousel",
+			"templateDescription": null,
+			"permanent": null,
+			"data": {
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Who's in charge of checking the weight capacity of the crane?",
+				"titleType": null,
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "Both the crane operator and the rigger are charge of checking the weight capacity of the crane. It's important that you both know!"
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": null,
+						"out-of-time-prompt": null
+					}
+				},
+				"prompt": "Swipe to select an answer",
+				"answers": [
+					{
+						"id": "2c58c55e-5c7c-f5f1-f488-573c5e40e7b5",
+						"content": "The crane operator",
+						"correct": null
+					},
+					{
+						"id": "d23577d8-9386-300c-d855-4dd1141ae879",
+						"content": "The rigger\n",
+						"correct": false
+					},
+					{
+						"id": "cfc51549-6ead-7de8-2e2c-3aa8eba795b3",
+						"content": "Both the crane operator and the rigger",
+						"correct": true
+					}
+				],
+				"randomize": false,
+				"carousel": null,
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ImageGallerySlideDataDocument",
+			"id": "25006d42-6f27-4f02-8aae-d76f7275de0c",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "25006d42-6f27-4f02-8aae-d76f7275de0c",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Image Gallery",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": null,
+				"titleType": null,
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/ns3hhhifus7u2kavrv6b.png",
+						"caption": "# Centring the load\n## The hook and wires run vertically to the centre the load's centre of gravity.\n\n## Riggers are responsible for telling the operator when they're at the centre of the load. Once you notify the crane driver they'll be able to proceed with lifting the load.\n\n_Let's see what happens when a load is under or over jibbed in the next slide..._"
+					}
+				],
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ComparisonSlideDataDocument",
+			"id": "5f69358a-5a5f-4569-b3ee-1664c3003741",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "5f69358a-5a5f-4569-b3ee-1664c3003741",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Over vs. Under Jibbed",
+				"titleType": null,
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/rrqwcndyjfnhhexgaxiu.png",
+					"label": "**Over Jibbed** <br>\nThe hook and the wires aren't perfectly vertical. The load is likely going to fly outwards, and there's a risk of tipping the crane over."
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/u7j9cl61bopymz1rcz0b.png",
+					"label": "**Under Jibbed** <br>\nThe hook and wires are under jibbed it protrudes outwards, and isn't vertically aligned. If you pick up the load while it's under jibbed the load will likely swing back into the crane.\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Drag to compare the content",
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.CircleTheAnswerSlideDataDocument",
+			"id": "3aa75b4e-a7e3-4f4a-a1be-fd97a94c8a5b",
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": null,
+							"content": "Who's in charge of making sure that the hook center of load is correctly jibbed?",
+							"id": "82868282-74df-4f48-848b-11107bd20b24",
+							"type": "text",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "Rigger",
+								"correct": true,
+								"id": "451f2685-e5fd-486e-b5dd-b6a76b447970",
+								"type": "text",
+								"text": null
+							},
+							{
+								"content": "Crane driver",
+								"correct": false,
+								"id": "9b94c3fa-7742-4dfb-94c7-836e06dc1db4",
+								"type": "text",
+								"text": null
+							},
+							{
+								"content": "Other personnel",
+								"correct": false,
+								"id": "69baafc7-ca45-4e8e-a8c3-ff51ad1f2d32",
+								"type": "text",
+								"text": null
+							}
+						],
+						"slideId": "3aa75b4e-a7e3-4f4a-a1be-fd97a94c8a5b"
+					}
+				],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "3aa75b4e-a7e3-4f4a-a1be-fd97a94c8a5b",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Circle the Answer",
+			"templateDescription": null,
+			"permanent": false,
+			"data": {
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Who is in charge of making sure that the hook center of load is correctly jibbed?",
+				"titleType": "text",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "The rigger is charge of making sure that the hook center of load is correctly jibbed."
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": null,
+						"out-of-time-prompt": null
+					}
+				},
+				"prompt": "Circle the correct answer",
+				"answers": {
+					"correct": "Rigger",
+					"incorrect": [
+						"Crane driver",
+						"Other personnel"
+					]
+				},
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ConnectSlideDataDocument",
+			"id": "d0950bc7-1e24-46c1-b86d-287d16c7beeb",
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Match the image to the jibbing term & consequence",
+							"content": "fit_content_assets/lmn3y0zgna38gege6hfu.png",
+							"id": "72c3dd0a-daec-40dd-a0bd-8007eb9c9fd4",
+							"type": "image",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "Over jibbed - the load will likely swing back into the crane.",
+								"correct": true,
+								"id": "3585fa42-d45d-4533-b5cb-502565be7536",
+								"type": null,
+								"text": null
+							},
+							{
+								"content": "Under jibbed - the load will likely swing back into the crane.",
+								"correct": false,
+								"id": "a7bd240b-8413-45ba-a9b9-48dc44db0b50",
+								"type": null,
+								"text": null
+							}
+						],
+						"slideId": "d0950bc7-1e24-46c1-b86d-287d16c7beeb"
+					},
+					{
+						"question": {
+							"category": "Match the image to the jibbing term & consequence",
+							"content": "fit_content_assets/q3z5bath9zwwvexgxql5.png",
+							"id": "8439efcb-45c2-4387-a41a-4bd17bc03e81",
+							"type": "image",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "Under jibbed - the load will likely swing back into the crane.",
+								"correct": true,
+								"id": "119957dc-b2dc-4ce8-b116-b20bd11c88d1",
+								"type": null,
+								"text": null
+							},
+							{
+								"content": "Over jibbed - the load will likely swing back into the crane.",
+								"correct": false,
+								"id": "e3a71f94-7989-4c8d-80ad-54b821e8126f",
+								"type": null,
+								"text": null
+							}
+						],
+						"slideId": "d0950bc7-1e24-46c1-b86d-287d16c7beeb"
+					}
+				],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "d0950bc7-1e24-46c1-b86d-287d16c7beeb",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Connect",
+			"templateDescription": null,
+			"permanent": null,
+			"data": {
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Match the image to the jibbing term & consequence",
+				"titleType": "text",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": ""
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": null,
+						"out-of-time-prompt": null
+					}
+				},
+				"prompt": "Draw a line between each pair",
+				"pairs": [
+					{
+						"right": "Over jibbed - the load will likely swing back into the crane.",
+						"rightType": null,
+						"left": "fit_content_assets/lmn3y0zgna38gege6hfu.png",
+						"leftType": "image"
+					},
+					{
+						"right": "Under jibbed - the load will likely swing back into the crane.",
+						"rightType": null,
+						"left": "fit_content_assets/q3z5bath9zwwvexgxql5.png",
+						"leftType": "image"
+					}
+				],
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ComparisonSlideDataDocument",
+			"id": "0f3e30ea-bc32-4a2a-9dfc-a6d5aeb8e9d3",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "0f3e30ea-bc32-4a2a-9dfc-a6d5aeb8e9d3",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": null,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Signals to Move the Hook",
+				"titleType": null,
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/n5coxruqgl5fo99ihwkd.gif",
+					"label": "## **Lower**\nIf you want the hook lowered, point downwards and move your hand in small circles."
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/md5xzbplfrniqihlthpb.gif",
+					"label": "## **Hoist**\nWhen your load is ready to be lifted raise your arm and point upwards and then move your hand in small circles."
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Drag to compare the content",
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ImageCollectionSlideDataDocument",
+			"id": "b2048264-95cf-4720-8a03-630f521d5c36",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "b2048264-95cf-4720-8a03-630f521d5c36",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Image Collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": null,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Stop Signals",
+				"titleType": null,
+				"prompt": "Select each image to learn the differences",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "## **Stop**\nIf you want your crane driver to stop you should continuously open your arms wide out and then move your arms horizontally towards the centre of your chest.",
+						"image": "fit_content_assets/qwfenqv2ijcnizmt9pcs.gif",
+						"narration": null
+					},
+					{
+						"content": "## **Emergency Stop**\nIn an emergency you would indicate to your crane driver by using **both arms** to make the same in and out motion as the 'stop' action.",
+						"image": "fit_content_assets/zudf7xb2vaznoxrycbwy.gif",
+						"narration": null
+					}
+				],
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ImageGallerySlideDataDocument",
+			"id": "717615d0-ae00-429e-aeff-8d8ae164f528",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "717615d0-ae00-429e-aeff-8d8ae164f528",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Image Gallery",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": null,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": null,
+				"titleType": null,
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/ngwytuvkx7g7swrjmath.jpg",
+						"caption": "# Working with Boom Cranes\n## There are two special signals that are used in conjunction with boom cranes, for when you want to raise or lower the boom."
+					},
+					{
+						"image": "fit_content_assets/nutgrqsarvwlaler2aft.png",
+						"caption": "## **Boom Down**\nWhen you want the boom lowered extend your arm, close your fist and point your thumb down."
+					},
+					{
+						"image": "fit_content_assets/zklqup3yffxwcj1bthve.png",
+						"caption": "## **Boom Up**\nWhen you want the boom raised extend your arm, close your fist and point your thumb up."
+					}
+				],
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.MultipleChoiceGameSlideDataDocument",
+			"id": "6769a1bb-0575-46a9-9d6b-65369ae2cf7c",
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": null,
+							"content": "fit_content_assets/mxo3bqxkauqbv5c0txlq.png",
+							"id": "59a0e7d7-8b91-4a91-bd56-c732cd8bfa56",
+							"type": "image",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "To raise the boom",
+								"correct": true,
+								"id": "2021c811-2367-4000-916e-28ec3996b155",
+								"type": "text",
+								"text": null
+							},
+							{
+								"content": "To tell the crane operator to stop",
+								"correct": false,
+								"id": "4b959f6b-9cbd-46ab-ad4d-385f2370410a",
+								"type": "text",
+								"text": null
+							},
+							{
+								"content": "To hoist the load",
+								"correct": false,
+								"id": "db877fc6-f7eb-4a9a-aa9e-a68d23d6a9d2",
+								"type": "text",
+								"text": null
+							}
+						],
+						"slideId": "6769a1bb-0575-46a9-9d6b-65369ae2cf7c"
+					}
+				],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "6769a1bb-0575-46a9-9d6b-65369ae2cf7c",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "multiple-choice-game",
+			"subtype": "true-or-false",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": null,
+			"data": {
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "fit_content_assets/mxo3bqxkauqbv5c0txlq.png",
+				"titleType": "image",
+				"subtitle": "# In what scenario would you use this signal?",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "When you extend your arm and make a thumbs up signal it means you want the arm of the boom crane to be raised."
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": null,
+						"out-of-time-prompt": null
+					}
+				},
+				"prompt": "Select the correct answer",
+				"additionalContent": null,
+				"additionalContentType": null,
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Ok, I'm done",
+				"answers": [
+					{
+						"id": "e2840df2-6b41-8b36-f19a-8eff018b37a3",
+						"content": "To raise the boom",
+						"correct": true
+					},
+					{
+						"id": "edfa82ab-e096-dc0e-a839-8910202ace7a",
+						"content": "To tell the crane operator to stop",
+						"correct": null
+					},
+					{
+						"content": "To hoist the load",
+						"correct": false
+					}
+				]
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ImageMultipleChoiceSlideDataDocument",
+			"id": "ded1a82e-a98d-4385-9af5-5d889f9e0919",
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": null,
+							"content": "Which signal would you make for an emergency stop?",
+							"id": "f6c4926a-a3be-448d-bdd3-13e6e552bfc9",
+							"type": null,
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "fit_content_assets/kzsfqndc4yxab21b0yak.png",
+								"correct": true,
+								"id": "906aab29-0072-490d-8aec-be4f7f30415c",
+								"type": "image",
+								"text": null
+							},
+							{
+								"content": "fit_content_assets/mlahjvd2jjbuiymjv4u5.png",
+								"correct": false,
+								"id": "32cac2c7-5f28-4da1-9212-b04700cc6ae0",
+								"type": "image",
+								"text": null
+							},
+							{
+								"content": "fit_content_assets/yiaypfe0ip83aocv4f7m.png",
+								"correct": false,
+								"id": "f40220e8-8394-4998-b324-b1636adb0967",
+								"type": "image",
+								"text": null
+							},
+							{
+								"content": "fit_content_assets/j5z9lwhwawdgbgduuhjr.png",
+								"correct": false,
+								"id": "0312d12c-798f-41aa-8ee5-cbc9c75c0f43",
+								"type": "image",
+								"text": null
+							}
+						],
+						"slideId": "ded1a82e-a98d-4385-9af5-5d889f9e0919"
+					}
+				],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "ded1a82e-a98d-4385-9af5-5d889f9e0919",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "image-multiple-choice",
+			"subtype": "multiple-choice",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Multiple Choice: Image",
+			"templateDescription": "Select the correct image(s)",
+			"permanent": null,
+			"data": {
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Which signal would you make for an emergency stop?",
+				"titleType": null,
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "In an emergency you would indicate to your crane driver by extending **both arms** horizontally outwards, and then inwards towards your chest."
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": null,
+						"out-of-time-prompt": null
+					}
+				},
+				"prompt": "Select the correct answer",
+				"answers": [
+					{
+						"id": "2476cd60-e503-69fe-7940-fa9021d7e5e3",
+						"image": "fit_content_assets/kzsfqndc4yxab21b0yak.png",
+						"correct": true
+					},
+					{
+						"id": "78d94773-9568-4273-a0a9-2740fc831dbb",
+						"image": "fit_content_assets/mlahjvd2jjbuiymjv4u5.png",
+						"correct": null
+					},
+					{
+						"id": "e11ae510-9c85-7da4-6a2e-d8106b713f2b",
+						"image": "fit_content_assets/yiaypfe0ip83aocv4f7m.png",
+						"correct": null
+					},
+					{
+						"image": "fit_content_assets/j5z9lwhwawdgbgduuhjr.png",
+						"correct": false
+					}
+				],
+				"selectable": 1,
+				"reject": false,
+				"doneText": "Continue"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.GameMemorySlideDataDocument",
+			"id": "d3bd8cd5-57c3-4456-8b73-ee341ae1c964",
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Match the signal to the correct meaning",
+							"content": "fit_content_assets/scralytb1ro6djpda5in.png",
+							"id": "4c6e4e18-fc0b-48f4-84d7-f22485a91f3e",
+							"type": "image",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "Stop",
+								"correct": true,
+								"id": "7e10a93e-f1d2-4b08-bb2c-c58cb9e091bb",
+								"type": "image",
+								"text": null
+							},
+							{
+								"content": null,
+								"correct": false,
+								"id": "c45d1f99-6689-4546-a7f9-168cade6a336",
+								"type": "incorrect-answer",
+								"text": null
+							}
+						],
+						"slideId": "d3bd8cd5-57c3-4456-8b73-ee341ae1c964"
+					},
+					{
+						"question": {
+							"category": "Match the signal to the correct meaning",
+							"content": "fit_content_assets/pcj7xrtiwgfqximtgday.png",
+							"id": "9644dd09-0a84-4bef-8901-fadf1a9cc88b",
+							"type": "image",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "Lower the boom",
+								"correct": true,
+								"id": "552ab527-f8e8-47b7-a3a0-5653be3e65df",
+								"type": "image",
+								"text": null
+							},
+							{
+								"content": null,
+								"correct": false,
+								"id": "128b3e5e-fa7a-4784-a639-173e5d247e33",
+								"type": "incorrect-answer",
+								"text": null
+							}
+						],
+						"slideId": "d3bd8cd5-57c3-4456-8b73-ee341ae1c964"
+					},
+					{
+						"question": {
+							"category": "Match the signal to the correct meaning",
+							"content": "fit_content_assets/pzzdyvjsydy8yhhc0jp5.png",
+							"id": "470d16c3-d1ea-45f3-9e87-b274a7da5a47",
+							"type": "image",
+							"text": null
+						},
+						"answers": [
+							{
+								"content": "Raise the hook",
+								"correct": true,
+								"id": "ff699b2b-68d2-46a2-a910-61c54aae6455",
+								"type": "image",
+								"text": null
+							},
+							{
+								"content": null,
+								"correct": false,
+								"id": "9fdf781b-8c63-433e-8ad5-ff38267b5353",
+								"type": "incorrect-answer",
+								"text": null
+							}
+						],
+						"slideId": "d3bd8cd5-57c3-4456-8b73-ee341ae1c964"
+					}
+				],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "d3bd8cd5-57c3-4456-8b73-ee341ae1c964",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "game-memory",
+			"subtype": "memory",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Memory",
+			"templateDescription": "Find the matching tiles",
+			"permanent": null,
+			"data": {
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Match the signal to the correct meaning",
+				"titleType": null,
+				"game": {
+					"timer": {
+						"limit": 20000,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": {
+						"max": 8000,
+						"min": 5000
+					}
+				},
+				"prompt": "Find a pair of matching tiles",
+				"description": "Use your memory to find the matching tiles. Tap on a tile to select it and then tap its matching pair.\n",
+				"tiles": [
+					{
+						"left": "fit_content_assets/scralytb1ro6djpda5in.png",
+						"leftType": "image",
+						"right": "Stop",
+						"rightType": null
+					},
+					{
+						"left": "fit_content_assets/pcj7xrtiwgfqximtgday.png",
+						"leftType": "image",
+						"right": "Lower the boom",
+						"rightType": null
+					},
+					{
+						"left": "fit_content_assets/pzzdyvjsydy8yhhc0jp5.png",
+						"leftType": "image",
+						"right": "Raise the hook",
+						"rightType": null
+					}
+				],
+				"doneText": "Move on"
+			}
+		},
+		{
+			"_t": "Hippo.Infrastructure.Lessons.Slides.SlideDataDocuments.ExitSlideDataDocument",
+			"id": "f6158efa-9543-4860-b01d-a760adddef44",
+			"metadata": {
+				"questions": [],
+				"question": null,
+				"answers": null,
+				"friedrichType": null,
+				"friedrichId": null,
+				"score": null,
+				"slideId": "f6158efa-9543-4860-b01d-a760adddef44",
+				"slideIndexWithinQuestionPool": null,
+				"questionPoolNumberQuestions": null
+			},
+			"type": "exit",
+			"subtype": "default",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Exit Lesson",
+			"templateDescription": null,
+			"permanent": true,
+			"data": {
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": null
+				},
+				"title": "Nice work. You've completed this lesson.",
+				"titleType": null,
+				"content": "",
+				"buttonText": "Exit Lesson"
+			}
+		}
+	],
+	"title": "Communicating with Crane Operators",
+	"scorm": true,
+	"id": "632a850a1808f3fc6bdd34dc"
+}
